@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Dataset files (large — download with --download flag)
+data/
+*.txt
+*.csv
+
+# Trained model files
+*.pkl
+*.joblib
+*.h5
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
